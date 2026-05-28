@@ -15,6 +15,7 @@ services:
 
   php:
     build: ./php
+    image: 4-php:latest
     volumes:
       - ./www:/var/www/html
     networks:
