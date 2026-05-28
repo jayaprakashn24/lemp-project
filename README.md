@@ -1,4 +1,19 @@
-Here’s your content converted into a clean `README.md` format suitable for GitHub or project documentation:
+Project:  docker compose and Dockerize a simple PHP/NodeJS app + DB using Docker Compose  
+
+### 🛠️ Hands-On Docker Compose Example: PHP + MySQL App
+✅Project Structure
+```sh
+lemp-project/
+│
+├── docker-compose.yml
+│
+├── nginx/
+│    └── default.conf
+├── php/
+│    └── Dockerfile
+├── www/
+│    └── index.php
+```
 
 # 🚀 Understanding the LEMP Stack
 
