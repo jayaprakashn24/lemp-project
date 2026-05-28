@@ -1,5 +1,3 @@
-version: '3.9'
-
 services:
   nginx:
     image: nginx:latest
@@ -14,8 +12,8 @@ services:
       - lempnet
 
   php:
-    build: ./php
-    image: 4-php:latest
+    build:
+      context: ./php
     volumes:
       - ./www:/var/www/html
     networks:
